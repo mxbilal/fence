@@ -23,8 +23,8 @@ You need only the phone app to start. The laptop and the iPhone are extras.
 - **Insights**: screen time, unlocks, battery, signal, which app used the camera or microphone, and which blocked apps keep trying to connect
 - **Ad block**: point the whole phone at a DNS server that refuses ad and tracker addresses
 - **Inbox**: keep messages that get deleted, search old notifications, and hide the ones you don't want. It can be locked with a fingerprint
-- **Drop**: open the phone's photos, files and info in any browser on the same Wi-Fi, and pass text and files both ways. You choose what is shared and allow each device yourself
-- **Laptop**: its screen as live video with sound, with taps, scrolling and a keyboard, plus its photos, files, camera, volume, brightness and lock. Back up new photos to it, send things to it from any app, and use the phone as a game controller or air mouse. At home, or from anywhere if you switch that on
+- **Drop**: open the phone's photos, files and info in any browser on the same Wi-Fi, and pass text and files both ways. With Fence on the laptop too, copy any number of photos there and paste them anywhere. You choose what is shared and allow each device yourself
+- **Laptop**: its screen as live video with sound, with taps, scrolling and a keyboard, plus its photos, files, camera, volume, brightness and lock. Record that screen, find any file by name, open and close apps, restart it or shut it down, and copy text and pictures between the two. It can lock itself when you leave, and a Windows laptop can show its notifications on the phone. Back up new photos to it, send things to it from any app, and use the phone as a game controller or air mouse. At home, or from anywhere if you switch that on
 - **iPhone alerts**: SMS and calls on the Android phone show up on your iPhone, wherever it has internet
 
 ## Set it up
@@ -104,6 +104,8 @@ Open **Laptop** and tap **Its screen**.
 | A laptop you do not use any more | In **Laptop**, three dots, **Remove this laptop** |
 | No picture, no sound, or taps do nothing | On a Mac, open Fence's page from the menu bar and click **Allow** at the top. Allowing Terminal does nothing for the app |
 | No sound or video on Windows N | Install the Media Feature Pack in Settings, Optional features |
+| Restart or Shut down does nothing on a Mac | macOS asks once whether Fence may control System Events. Say yes, or allow it in Privacy & Security, Automation |
+| No notifications from the laptop | They come from Windows only, while Drop is on and both are on the same Wi-Fi |
 | Android blocks SMS or Notification access | Settings, Apps, Fence, three-dot menu, **Allow restricted settings** |
 
 ## Good to know
